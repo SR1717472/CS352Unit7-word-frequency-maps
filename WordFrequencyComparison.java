@@ -24,7 +24,7 @@ public class WordFrequencyComparison {
 
         // Change this path to "test.txt" while testing, then switch to your 200+ KB Gutenberg .txt file
 
-        String filePath = "test.txt";
+        String filePath = "book.txt";
 
 
 
